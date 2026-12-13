@@ -1,0 +1,311 @@
+[
+  {
+    "id": "preset-receta-banda-chef",
+    "name": "Receta Banda Chef",
+    "category": "recipe",
+    "description": "Cabecera negra sólida con icono invertido, pasos numerados y separador ornamental.",
+    "mode": "recipe",
+    "sizeId": "T30x50v",
+    "layout": "band-header",
+    "fontFamily": "sans",
+    "border": "thin",
+    "icon": "pot",
+    "iconPosition": "title-left",
+    "align": "left",
+    "fontScale": 1,
+    "options": { "withDate": true, "qr": false, "qrContent": "cuerpo" },
+    "sample": {
+      "title": "LENTEJAS CASERAS",
+      "recipe": "300 g lentejas · 1 zanahoria\n1 cebolla · 2 ajos · pimentón\n---\n1 Sofríe verdura 8 min.\n2 Añade lentejas y cubre con agua.\n3 Cuece 40 min a fuego suave."
+    }
+  },
+  {
+    "id": "preset-receta-ficha-bistro",
+    "name": "Receta Ficha Bistró",
+    "category": "recipe",
+    "description": "Ficha estructurada en bloques INGREDIENTES y PREPARACIÓN con tipografía serif editorial.",
+    "mode": "recipe",
+    "sizeId": "T30x50v",
+    "layout": "kitchen-grid",
+    "fontFamily": "serif",
+    "border": "classic-ornate",
+    "icon": "utensils",
+    "iconPosition": "title-left",
+    "align": "left",
+    "fontScale": 1,
+    "options": { "withDate": false, "qr": false, "qrContent": "cuerpo" },
+    "sample": {
+      "title": "POLLO AL AJILLO",
+      "recipe": "600 g pollo · 6 ajos · vino blanco\nAOVE · laurel · sal y pimienta\n---\n1 Dora el pollo y reserva.\n2 Fríe ajos laminados a fuego medio.\n3 Añade vino y reduce 15 min."
+    }
+  },
+  {
+    "id": "preset-receta-artesanal",
+    "name": "Repostería Artesanal",
+    "category": "recipe",
+    "description": "Pastilla negra hero con letra manuscrita y marco vintage para bizcochos y panes.",
+    "mode": "recipe",
+    "sizeId": "T30x50v",
+    "layout": "hero-pill",
+    "fontFamily": "hand",
+    "border": "ticket",
+    "icon": "bread",
+    "iconPosition": "header-center",
+    "align": "center",
+    "fontScale": 1.05,
+    "options": { "withDate": true, "qr": false, "qrContent": "cuerpo" },
+    "sample": {
+      "title": "BIZCOCHO DE YOGUR",
+      "recipe": "1 yogur · 3 harina · 2 azúcar\n1 aceite · 3 huevos · 1 levadura\n---\n1 Mezcla todo sin grumos.\n2 Horno 180 °C · 35 min."
+    }
+  },
+  {
+    "id": "preset-receta-qr-express",
+    "name": "Receta Express + QR",
+    "category": "recipe",
+    "description": "Banda superior moderna con icono de reloj, pasos numerados y código QR.",
+    "mode": "recipe",
+    "sizeId": "T30x50v",
+    "layout": "band-header",
+    "fontFamily": "sans",
+    "border": "rounded",
+    "icon": "clock",
+    "iconPosition": "top-right",
+    "align": "left",
+    "fontScale": 1,
+    "options": { "withDate": false, "qr": true, "qrContent": "cuerpo" },
+    "sample": {
+      "title": "SALSA PESTO 5 MIN",
+      "recipe": "50 g albahaca · 30 g piñones\n50 g parmesano · 1 ajo · AOVE\n---\n1 Tritura piñones, ajo y queso.\n2 Emulsiona con albahaca y AOVE."
+    }
+  },
+  {
+    "id": "preset-tupper-ficha-congelador",
+    "name": "Ficha Congelador Pro (+1m)",
+    "category": "tupper",
+    "description": "Rejilla de cocina con casillas invertidas ELAB., CAD. y NOTAS.",
+    "mode": "tupper",
+    "sizeId": "T50x30",
+    "layout": "kitchen-grid",
+    "fontFamily": "sans",
+    "border": "rounded",
+    "icon": "snowflake",
+    "iconPosition": "title-left",
+    "align": "left",
+    "fontScale": 1.05,
+    "options": { "expPreset": "+1m" },
+    "sample": {
+      "dish": "CALDO DE POLLO",
+      "madeDate": "2026-12-12",
+      "expDate": "2027-01-12",
+      "notes": "2 raciones · descongelar en nevera"
+    }
+  },
+  {
+    "id": "preset-tupper-split-nevera",
+    "name": "Tupper Nevera Split (+3d)",
+    "category": "tupper",
+    "description": "Doble columna con icono grande a la izquierda y fechas claras a la derecha.",
+    "mode": "tupper",
+    "sizeId": "T50x30",
+    "layout": "split-icon",
+    "fontFamily": "sans",
+    "border": "dashed",
+    "icon": "fridge",
+    "iconPosition": "title-left",
+    "align": "left",
+    "fontScale": 1.05,
+    "options": { "expPreset": "+3d" },
+    "sample": {
+      "dish": "CREMA DE CALABAZA",
+      "madeDate": "2026-12-12",
+      "expDate": "2026-12-15",
+      "notes": "Sin lactosa · remover antes de servir"
+    }
+  },
+  {
+    "id": "preset-tupper-oficina-banda",
+    "name": "Tupper Microondas Banda",
+    "category": "tupper",
+    "description": "Cabecera negra de alto contraste con microondas invertido y notas de calentado.",
+    "mode": "tupper",
+    "sizeId": "T50x30",
+    "layout": "band-header",
+    "fontFamily": "mono",
+    "border": "thin",
+    "icon": "microwave",
+    "iconPosition": "title-left",
+    "align": "left",
+    "fontScale": 1,
+    "options": { "expPreset": "+3d" },
+    "sample": {
+      "dish": "ARROZ CON VERDURAS",
+      "madeDate": "2026-12-12",
+      "expDate": "2026-12-15",
+      "notes": "Calentar 2 min a 700 W"
+    }
+  },
+  {
+    "id": "preset-tupper-tarro-editorial",
+    "name": "Tarro Conserva Editorial",
+    "category": "tupper",
+    "description": "Pastilla hero elegante en serif para tarros de mermelada, salsas y despensa.",
+    "mode": "tupper",
+    "sizeId": "T50x30",
+    "layout": "hero-pill",
+    "fontFamily": "serif",
+    "border": "ticket",
+    "icon": "jar",
+    "iconPosition": "header-center",
+    "align": "center",
+    "fontScale": 1.05,
+    "options": { "expPreset": "+3m" },
+    "sample": {
+      "dish": "MERMELADA DE FRESA",
+      "madeDate": "2026-12-12",
+      "expDate": "2027-03-12",
+      "notes": "Casera · conservar en frío tras abrir"
+    }
+  },
+  {
+    "id": "preset-casa-trastero",
+    "name": "Caja trastero industrial",
+    "category": "home",
+    "description": "Marco grueso + pastilla hero en monoespaciada y badge invertido de caja.",
+    "mode": "home",
+    "sizeId": "T50x30",
+    "layout": "hero-pill",
+    "fontFamily": "mono",
+    "border": "bold-frame",
+    "icon": "box",
+    "iconPosition": "title-left",
+    "align": "center",
+    "fontScale": 1.1,
+    "options": { "showCode": true },
+    "sample": {
+      "title": "ROPA INVIERNO",
+      "subtitle": "Estantería superior · abrigos y bufandas",
+      "code": "TR-01"
+    }
+  },
+  {
+    "id": "preset-casa-cables-split",
+    "name": "Cables y Electrónica Pro",
+    "category": "home",
+    "description": "Dos columnas con icono USB grande, tipografía técnica mono y badge invertido.",
+    "mode": "home",
+    "sizeId": "T50x30",
+    "layout": "split-icon",
+    "fontFamily": "mono",
+    "border": "notched",
+    "icon": "usb",
+    "iconPosition": "title-left",
+    "align": "left",
+    "fontScale": 1,
+    "options": { "showCode": true },
+    "sample": {
+      "title": "CABLES USB-C",
+      "subtitle": "Cargadores rápidos 65 W y adaptadores HDMI",
+      "code": "ELEC-02"
+    }
+  },
+  {
+    "id": "preset-casa-botiquin-banda",
+    "name": "Botiquín y Farmacia",
+    "category": "home",
+    "description": "Banda negra de emergencia con cruz invertida y detalle claro del contenido.",
+    "mode": "home",
+    "sizeId": "T50x30",
+    "layout": "band-header",
+    "fontFamily": "sans",
+    "border": "double",
+    "icon": "first-aid",
+    "iconPosition": "title-left",
+    "align": "center",
+    "fontScale": 1.1,
+    "options": { "showCode": true },
+    "sample": {
+      "title": "BOTIQUÍN CASA",
+      "subtitle": "Tiritas, gasas, antiséptico y termómetro",
+      "code": "BOT-01"
+    }
+  },
+  {
+    "id": "preset-casa-taller-grid",
+    "name": "Taller y Tornillería",
+    "category": "home",
+    "description": "Ficha técnica con esquinas marcadas, llave inglesa y código de cajón.",
+    "mode": "home",
+    "sizeId": "T50x30",
+    "layout": "kitchen-grid",
+    "fontFamily": "mono",
+    "border": "corner-marks",
+    "icon": "wrench",
+    "iconPosition": "title-left",
+    "align": "left",
+    "fontScale": 1,
+    "options": { "showCode": true },
+    "sample": {
+      "title": "TORNILLERÍA",
+      "subtitle": "Tacos 6 mm, alcayatas y brocas pared",
+      "code": "HERR-03"
+    }
+  },
+  {
+    "id": "preset-libre-wifi-split",
+    "name": "Wi-Fi Invitados Split",
+    "category": "free",
+    "description": "Icono Wi-Fi grande en columna izquierda y credenciales nítidas en monoespaciada.",
+    "mode": "free",
+    "sizeId": "T50x30",
+    "layout": "split-icon",
+    "fontFamily": "mono",
+    "border": "rounded",
+    "icon": "wifi",
+    "iconPosition": "title-left",
+    "align": "left",
+    "fontScale": 1.05,
+    "options": {},
+    "sample": {
+      "text": "WI-FI INVITADOS\nRed: MiCasa_5G\nClave: bienvenido2026"
+    }
+  },
+  {
+    "id": "preset-libre-fragil-hero",
+    "name": "Aviso Frágil Hero",
+    "category": "free",
+    "description": "Pastilla negra de alerta con triángulo invertido y marco industrial grueso.",
+    "mode": "free",
+    "sizeId": "T50x30",
+    "layout": "hero-pill",
+    "fontFamily": "sans",
+    "border": "bold-frame",
+    "icon": "warning",
+    "iconPosition": "header-center",
+    "align": "center",
+    "fontScale": 1.15,
+    "options": {},
+    "sample": {
+      "text": "FRÁGIL\nMANIPULAR CON CUIDADO\nNO APILAR"
+    }
+  },
+  {
+    "id": "preset-libre-regalo-hand",
+    "name": "Etiqueta Regalo Manuscrita",
+    "category": "free",
+    "description": "Composición cálida con tipografía manuscrita, separador ornamental e icono de regalo.",
+    "mode": "free",
+    "sizeId": "T50x30",
+    "layout": "hero-pill",
+    "fontFamily": "hand",
+    "border": "classic-ornate",
+    "icon": "gift",
+    "iconPosition": "header-center",
+    "align": "center",
+    "fontScale": 1.1,
+    "options": {},
+    "sample": {
+      "text": "HECHO CON CARIÑO\n---\nPara ti · ¡Disfrútalo mucho!"
+    }
+  }
+]

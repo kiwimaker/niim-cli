@@ -1,0 +1,64 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "niim-cli"
+version = "0.1.0"
+description = "macOS CLI to design, preview, and print crisp 1-bit labels on NIIMBOT B1 Pro over BLE."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "kiwimaker" },
+]
+keywords = ["niimbot", "b1-pro", "thermal-printer", "ble", "labels", "macos", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Environment :: MacOS X",
+    "Intended Audience :: End Users/Desktop",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: MacOS :: MacOS X",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Printing",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "bleak>=2.0",
+    "pillow>=10.0",
+    "qrcode>=7.4",
+    "fonttools>=4.50",
+    "brotli>=1.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/kiwimaker/niim-cli"
+Repository = "https://github.com/kiwimaker/niim-cli"
+Issues = "https://github.com/kiwimaker/niim-cli/issues"
+
+[project.scripts]
+niim-cli = "niim_cli.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["niim_cli*"]
+
+[tool.setuptools.package-data]
+niim_cli = ["assets/*.json", "assets/fonts/*.woff2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
