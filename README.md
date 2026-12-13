@@ -24,13 +24,11 @@ Rendered directly with `niim-cli render --framed`:
 | :---: | :---: |
 | ![Home storage label preview](docs/examples/home-split-icon.png) | ![Guest Wi-Fi label preview](docs/examples/free-wifi-qr.png) |
 
-### Printed Label Photo
+### Printed on NIIMBOT B1 Pro
 
-> **Coming soon**: Real-world photo of a printed label on a NIIMBOT B1 Pro will be added here (`docs/examples/printed-label-photo.jpg`).
-
-<!--
-![Real printed label on NIIMBOT B1 Pro](docs/examples/printed-label-photo.jpg)
--->
+<p align="center">
+  <img src="docs/examples/printed-label-photo.jpg" alt="Printed thermal label on a NIIMBOT B1 Pro showing niim-cli workflow" width="420">
+</p>
 
 ---
 

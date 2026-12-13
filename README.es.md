@@ -24,13 +24,11 @@ Generadas directamente con `niim-cli render --framed`:
 | :---: | :---: |
 | ![Vista previa caja cables](docs/examples/home-split-icon.png) | ![Vista previa Wi-Fi QR](docs/examples/free-wifi-qr.png) |
 
-### Foto de etiqueta real impresa
+### Impresa en una NIIMBOT B1 Pro
 
-> **Próximamente**: aquí añadiremos una foto real de una etiqueta impresa en la NIIMBOT B1 Pro (`docs/examples/printed-label-photo.jpg`).
-
-<!--
-![Foto real de etiqueta impresa en NIIMBOT B1 Pro](docs/examples/printed-label-photo.jpg)
--->
+<p align="center">
+  <img src="docs/examples/printed-label-photo.jpg" alt="Etiqueta térmica impresa en una NIIMBOT B1 Pro mostrando el flujo de niim-cli" width="420">
+</p>
 
 ---
 
